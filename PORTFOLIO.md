@@ -39,10 +39,70 @@ The project was designed with a focus to minimize component dependencies, ensuri
 YouTube: https://youtu.be/yQFOX5VP178
 Github: https://github.com/BVDIDEV-stdio/THESIS_WORK
 
+
+
+
+
+
+### Test Assignment : (b)race yourself 
+[*see repo*](https://github.com/BVDIDEV-stdio/ghost-task)
+
+A mini-project I made as an assignment from a potential (not anymore) employer. So it ends up in my portfolio, why not.
+
+**Gameplay**
+- First run: the player casually drives through the route. Their movements are real-time recorded during this run.\
+![Bruh gif gone](/gif1.gif)
+- Second run: the player competes a "ghost" car that replays the exact movements from their first run, allowing them to race against their own previous performance. \
+![Bruh this one gone too](/gif.gif)
+
+**Features**
+- *Input Recording* is as precise as Rigidbody (and I guess physics engine) calculations are. Input record is called in Update exactly because it records a rigidbody-using "pawn" (car);
+- *Input Replay* simply passes input commands into controller - like if player would do. This was made possible thanks to input-reading interface that both *player input class* and *input  replay class* derive from. Of course had to tweak SimCadeVehicleController a little to support input-transmitting classes, as well as new InputSystem;
+- CineMachine camera transitions
+
+### Test Assignment : Crane VR Training
+[*see repo*](https://github.com/BVDIDEV-stdio/TestAssignment-vr-crane-gasAnalyzer)
+**Gameplay**
+- Features a controllable overhead crane. Each degree of freedom and direction (girder, hoist and hook block height) is controlled separately.
+- "Gas analyzer": a compound device. A display and a sensor connected with cable. Display is to show distance between "closest danger" and the sensor. The device can be enabled or disabled. A spinning dog on the loading screen - absolutely necessary.
+[[pics underway]]
+
+### Condition A
+Done as part of the master degree student practice track. UE5 programmer (and former 3D generalist)
+**Features done**
+- Ability bug fixes
+- "Safe zone decal" basis
+<img width="1280" height="676" alt="5210708990310946204" src="https://github.com/user-attachments/assets/031b2b90-c6a7-45c3-8c83-dcf42b4c1edc" />
+
+- Switching characters: new input commands (Desperados-like) / RTS Camera C++ extension for smooth cam jumping to the char on double key press / picked char decal highlighting
+https://github.com/user-attachments/assets/763f91a1-45c8-4e17-8050-c4610dce69cf
+
+- Dialogue system logic
+https://github.com/user-attachments/assets/e02de0d3-05df-46b1-83ec-1e48b6a895a4
+
+- weak enemy AI overhaul - enemies slow down in aggro mode while approaching target
+https://github.com/user-attachments/assets/2caab772-60e6-47f9-a799-b92fb3f660aa
+
+- Now working on "ability charges". In short - this is manapoint scale yet every ability costs 1 point (if an ability holds no special logic)
+https://github.com/user-attachments/assets/80a62f38-892e-4165-8766-efcc8a12d25d
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### A small Snippet Project - Unreal Engine
 https://youtu.be/MTQOhWPwzuw
 The snippet project feature modular character system as well as an animation rig enhanced with leg IK so they align on slopes and uneven surfaces.
-### 3D art
+# Portfolio - 3D art
 <div>
   <img src="/SHOTGUN_STYLIZED.png" width="500"/>
   <img src="/SHOTGUN_STYLIZED_2.png" width="500"/>
@@ -74,45 +134,10 @@ The snippet project feature modular character system as well as an animation rig
   <img src="/scr_team_work1.png" width="300"/>
   <img src="/scr_team_work2.png" width="300"/>
 </div>
-<p><em>Some of the models created as part of a team project (top-down stealth action) for my master's program</em></p>
+<p><em>Some models created as part of a team project (top-down stealth action) for my master's program</em></p>
 
 <div>
   <img src="/sawd_off1.png" width="300"/>
   <img src="/sawd_off2.png" width="300"/>
 </div>
 <p><em>Stylized sawed-off shotgun for a pet project of mine</em></p>
-
-
-
-
-
-### Test Assignment : (b)race yourself 
-[*see repo*](https://github.com/BVDIDEV-stdio/ghost-task)
-
-A mini-project I made as an assignment from a potential (not anymore) employer. So it ends up in my portfolio, why not.
-
-**Gameplay**
-- First run: the player casually drives through the route. Their movements are real-time recorded during this run.\
-![Bruh gif gone](/gif1.gif)
-- Second run: the player competes a "ghost" car that replays the exact movements from their first run, allowing them to race against their own previous performance. \
-![Bruh this one gone too](/gif.gif)
-
-**Features**
-- *Input Recording* is as precise as Rigidbody (and I guess physics engine) calculations are. Input record is called in Update exactly because it records a rigidbody-using "pawn" (car);
-- *Input Replay* simply passes input commands into controller - like if player would do. This was made possible thanks to input-reading interface that both *player input class* and *input  replay class* derive from. Of course had to tweak SimCadeVehicleController a little to support input-transmitting classes, as well as new InputSystem;
-- CineMachine camera transitions
-
-### Test Assignment : Crane VR Training
-[*see repo*](https://github.com/BVDIDEV-stdio/TestAssignment-vr-crane-gasAnalyzer)
-**Gameplay**
-- Features a controllable overhead crane. Each degree of freedom and direction (girder, hoist and hook block height) is controlled separately.
-- "Gas analyzer": a compound device. A display and a sensor connected with cable. Display is to show distance between "closest danger" and the sensor. The device can be enabled or disabled. A spinning dog on the loading screen - absolutely necessary.
-[[pics underway]]
-
-### Pet project
-*//repo is private*
-Is on game design stage. No code demonstrated via repo link since it's not final - defining system flows should be carried out first. Current code is clean enough for a proto - I practiced on it to keep my skills sharp.
-[[gifs underway]]
-Code: Inventory system done, hitscan guns + visual feedback done. Ammo spending via shot and reload done. UI base window class done.
-
-Project game design mainly focuses on a simple CRPG-system support and FPS battle-core.
