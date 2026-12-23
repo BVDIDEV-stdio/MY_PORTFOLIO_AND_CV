@@ -131,8 +131,8 @@ The snippet project feature modular character system as well as an animation rig
 <div>
   <img src="/study_columns.png" width="300"/>
   <img src="/study_spike_n_arc.png" width="300"/>
-  <img src="/scr_team_work1.png" width="300"/>
-  <img src="/scr_team_work2.png" width="300"/>
+  <img src="/scr_team_work (1).png" width="300"/>
+  <img src="/scr_team_work (2).png" width="300"/>
 </div>
 <p><em>Some models created as part of a team project (top-down stealth action) for my master's program</em></p>
 
